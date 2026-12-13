@@ -1,5 +1,7 @@
 # 蔚来换电站
 
+![银色蔚来 ES6 停在带光伏屋顶的换电站内，车头朝向入口](./preview.webp)
+
 用 Blender 5.3.1 打开 [NIO_PowerSwapStation.blend](./NIO_PowerSwapStation.blend)。场景采用米制，内嵌贴图。
 
 | 顶层集合 | 模型内容 | 整体移动时选择 |
